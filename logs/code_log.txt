@@ -9,3 +9,21 @@
 2025-01-05 15:37:54.957867: Process Complete
 2025-01-05 15:37:54.958872: Process Complete
 2025-01-05 15:37:54.958872: Process Complete
+2026-12-17 16:59:02.463481: Preliminaries complete. Initiating ETL process
+2026-12-17 16:59:58.409264: Preliminaries complete. Initiating ETL process
+2026-12-17 17:00:01.261174: Data extraction complete. Initiating Transformation process
+2026-12-17 17:00:01.301908: Data transformation complete. Initiating Loading process
+2026-12-17 17:00:01.322353: Data saved to CSV file
+2026-12-17 17:00:03.465499: Data loaded to Database as a table, Executing queries
+2026-12-17 17:00:03.473709: Process Complete
+2026-12-17 17:00:03.482229: Process Complete
+2026-12-17 17:00:03.487058: Process Complete
+2026-12-17 17:04:42.415431: Preliminaries complete. Initiating ETL process
+2026-12-17 17:04:50.942730: Data extraction complete. Initiating Transformation process
+2026-12-17 17:04:51.068532: Data transformation complete. Initiating Loading process
+2026-12-17 17:04:51.258310: Data saved to CSV file
+2026-12-17 17:04:55.634376: Data loaded to Database as a table, Executing queries
+2026-12-17 17:04:55.654416: Validation passed: 10 rows confirmed in SQL Server and CSV
+2026-12-17 17:04:55.658325: Process Complete
+2026-12-17 17:04:55.667441: Process Complete
+2026-12-17 17:04:55.677177: Process Complete
